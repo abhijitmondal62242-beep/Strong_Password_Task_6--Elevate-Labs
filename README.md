@@ -1,0 +1,1 @@
+# Strong_Password_Task_6--Elevate-Labs
